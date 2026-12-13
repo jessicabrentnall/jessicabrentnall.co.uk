@@ -6,7 +6,7 @@ providers:
   - Jessica
 ---
 
-Leadership coaching at JBrentnall Digital is designed for engineering organisations looking to elevate, de-risk, and retain their technical leaders. Led directly by Jessica Brentnall, this service provides high-potential engineers, architects, and technical managers with the strategic grounding, organisational influence, and executive presence needed to lead complex initiatives, without relying on generic corporate management theory.
+Leadership coaching at Brentnall Digital is designed for engineering organisations looking to elevate, de-risk, and retain their technical leaders. Led directly by Jessica Brentnall, this service provides high-potential engineers, architects, and technical managers with the strategic grounding, organisational influence, and executive presence needed to lead complex initiatives, without relying on generic corporate management theory.
 
 Whether supporting a newly promoted lead engineer navigating their first multi-team platform rollout or a senior architect expanding their executive impact, coaching bridges the gap between hands-on engineering and strategic business leadership.
 

@@ -11,7 +11,7 @@ Architectural Project Support provides deep, hands-on technical architecture for
 Led by Jessica Brentnall, this service is designed for organisations that already have a defined problem or scoped piece of work and need focused architectural expertise to design the solution and guide implementation, without committing to a broad platform overhaul.
 
 ## When Project Support Makes Sense
-This engagement works best when your team knows what needs to be achieved, but needs senior architectural direction to figure out how to build it reliably. It is also an ideal, low-risk way to try working with JBrentnall Digital on a discrete piece of work before exploring broader strategic advisory.
+This engagement works best when your team knows what needs to be achieved, but needs senior architectural direction to figure out how to build it reliably. It is also an ideal, low-risk way to try working with Brentnall Digital on a discrete piece of work before exploring broader strategic advisory.
 
 ### Targeted Project Architecture
 Designing or improving specific components within your technical estate, focusing on performance, cost efficiency, resilience, or scalability for a defined product area or service.

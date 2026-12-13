@@ -24,7 +24,7 @@ blueprint:
 # Overrides any fields in the blueprint when viewing this component in the component browser
 preview:
   title: The team
-  description_html: <p>JBrentnall Digital is a small consultancy working with teams on technical and cultural change.</p>
+  description_html: <p>Brentnall Digital is a small consultancy working with teams on technical and cultural change.</p>
   people:
     - name: Jessica Brentnall
       role: Director

@@ -9,7 +9,7 @@ providers:
 
 Effective engineering practices give teams the clarity and tools to build reliable software with confidence. Ineffective ones simply add administrative drag without improving quality. The most valuable practices reduce operational friction, protect engineering time, and make high-quality delivery the default path.
 
-An Engineering Practices Assessment evaluates how engineering culture, tooling, and operational workflows operate on the ground. Led by JBrentnall Digital, this review identifies where operational noise is draining team velocity and delivers targeted, practical improvements that give your engineers capacity back.
+An Engineering Practices Assessment evaluates how engineering culture, tooling, and operational workflows operate on the ground. Led by Brentnall Digital, this review identifies where operational noise is draining team velocity and delivers targeted, practical improvements that give your engineers capacity back.
 
 ## When a Practices Assessment Makes Sense
 

@@ -204,5 +204,5 @@ J.
 ---
 
 <div style="text-align:center" markdown="1">
-<img src="{{site.baseurl}}/images/postlogo.png" width="150" alt="Logo of BRENTNALL DIGITAL, a company offering Architecture & Engineering Leadership on a contract basis">
+<img src="{{site.baseurl}}/images/postlogo.png" width="150" alt="Logo of BRENTNALL DIGITAL, a company offering Architecture, Security & Engineering Leadership on a contract basis">
 </div>

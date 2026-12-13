@@ -67,9 +67,9 @@ Whenever a small business rebrands, there’s a temptation to change everything 
 
 ## A Gradual Shift for the Website
 
-If you’re reading this here, you’ll notice the website still feels very much like my website for now. That’s intentional.
+If you’re reading this here, you’ll notice the site still carries a lot of my personal voice and history. That’s intentional.
 
-Between the two of us, I currently have the more established presence and search footprint, so switching the website over overnight didn’t make sense. Instead, the website will evolve gradually over time—moving away from being purely my personal website and becoming a fuller home for Brentnall Digital, including showcasing Moreton’s specialised services and case studies as he develops them.
+Between the two of us, I currently have the more established presence and search footprint, so flipping the entire site over overnight didn’t make sense. Moreton is already part of the team section here, and over time the website will continue evolving into a fuller home for Brentnall Digital, with more of Moreton’s services and case studies added as they take shape.
 
 ## What This Means If You Work With Us
 

@@ -4,7 +4,7 @@ title: Setting Up To Contract
 description: "The actions needed when getting set up as a limited company contractor in the UK."
 date: 2026-03-30
 image: "/images/posts/2026/03-30.jpg"
-tags: ["2026", "work"]
+tags: ["2026", "work", contracting]
 ---
 
 ---

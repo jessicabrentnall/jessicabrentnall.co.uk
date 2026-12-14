@@ -4,7 +4,7 @@ title: Considering My Services
 description: "Deciding what I offer as a contractor: technical strategy to leadership coaching"
 date: 2026-03-09
 image: "/images/posts/2026/03-09.jpg"
-tags: ["2026", "work"]
+tags: ["2026", "work", contracting]
 ---
 
 ---

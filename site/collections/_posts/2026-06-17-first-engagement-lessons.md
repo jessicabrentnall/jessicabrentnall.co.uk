@@ -4,7 +4,7 @@ title: Lessons in Contracting
 description: "Practical advice on billing, boundaries, and staying authentically yourself."
 date: 2026-06-17
 image: "/images/posts/2026/06-17.jpg"
-tags: ["2026", "work", contracting]
+tags: ["2026", "work", "contracting"]
 ---
 
 ---

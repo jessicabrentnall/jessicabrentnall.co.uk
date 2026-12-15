@@ -4,7 +4,7 @@ title: Rebranding to Brentnall Digital
 description: "Why we’re rebranding and what’s staying the same."
 date: 2026-12-15
 image: "/images/posts/2026/12-15.jpg"
-tags: ["2026", "work", contracting]
+tags: ["2026", "work", "contracting"]
 ---
 
 ---
@@ -17,7 +17,7 @@ tags: ["2026", "work", contracting]
 
 <br/>
 
-When I wrote about setting up to contract earlier this year, one of my "TL;DR" lessons was that naming isn’t permanent. You can always rebrand later if you pivot. Well, here we are.
+When I wrote about setting up to contract earlier this year, one of the lessons I outlined was that naming isn’t permanent. You can always rebrand later if you need or want to. Well, here we are.
 
 _JBrentnall Digital is moving to Brentnall Digital._
 
@@ -35,7 +35,7 @@ Dropping the "J" keeps the surname we already share and have built momentum arou
 
 My own work looks much the same as it did before the rebrand. What has grown is what the business can offer. Moreton’s experience differs from mine, and his experience in security is much stronger than my own. We both have extensive experience of senior engineering leadership, being responsible for entire technical departments. The useful thing to be clear about is how we decide who is the right fit.
 
-I still have the same areas of focus: architecture and engineering leadership. Day to day that is interim cover, technical strategy, and getting a platform into a state the people who run it can actually live with. Most of that experience is in regulated businesses, fintech included, on AWS and Azure.
+I still have the same areas of focus: architecture and engineering leadership. Day to day that is interim cover, technical strategy, and getting a platform into a state the people who run it can actually live with. Most of that experience is in regulated businesses, fintech included, on AWS and Azure, as well as governance, risk and compliance.
 
 Moreton is joining with his areas of focus spanning engineering leadership and security. He has run large engineering teams, covered senior technical security responsibilities, including through a major commercial partnership at a financial technology company.
 
@@ -78,7 +78,7 @@ For the foreseeable, this, my personal website, will be used both for my blog an
 
 Not all couples work well together, and we understand why this might be amusing or even a worry to some people. Moreton and I have a strong track record of working very successfully side-by-side.
 
-For those that don't know, back in 2019 we co-founded and ran DDD East Midlands Conference. This was a not-for-profit technology conference hosted in the NTU building in Nottingham. We ran the event successfully every two years for six years in total. The first event was organised just by the two of us, we had a third person join the committee for the second event and a team of 5 by the third and final event.
+For those that don't know, back in 2019 we co-founded and ran [DDD East Midlands Conference](https://dddeastmidlands.com/). This was a not-for-profit technology conference hosted in the NTU building in Nottingham. We ran the event successfully every two years for six years in total. The first event was organised just by the two of us, we had a third person join the committee for the second event and a team of 5 by the third and final event.
 
 I am still really proud of these events. We had challenges: a fire-alarm in the first event, the second event was run during the pandemic (with only one reported case of Covid after), and the third event was run during an economic crisis which made fund raising near impossible. Despite these challenges, each conference had a great environment and sense of community. We've had first time speakers go from DDD East Midlands to talking at conferences around the world. People have found jobs and even relocated to the East Midlands thanks to conversations and introductions with some of the sponsors. We raised money for causes we are passionate about. I could go on but I won't.
 

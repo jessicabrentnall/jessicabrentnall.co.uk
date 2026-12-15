@@ -4,7 +4,7 @@ title: Considering My Services
 description: "Deciding what I offer as a contractor: technical strategy to leadership coaching"
 date: 2026-03-09
 image: "/images/posts/2026/03-09.jpg"
-tags: ["2026", "work"]
+tags: ["2026", "work", "contracting"]
 ---
 
 ---
@@ -88,5 +88,5 @@ J.
 ---
 
 <div style="text-align:center" markdown="1">
-<img src="{{site.baseurl}}/images/postlogo.png" width="150" alt="Logo of BRENTNALL DIGITAL, a company offering Architecture & Engineering Leadership on a contract basis">
+<img src="{{site.baseurl}}/images/postlogo.png" width="150" alt="Logo of BRENTNALL DIGITAL, a company offering Architecture, Security & Engineering Leadership on a contract basis">
 </div>
